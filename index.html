@@ -4,14 +4,19 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Victoria Scott Zhang</title>
-<meta name="description" content="Writing and resume of Victoria Scott Zhang, Product Manager.">
+<meta name="description" content="Victoria Scott Zhang is a cloud product manager at IBM who writes about AI operations, containers, and cloud security, and builds (and occasionally breaks) side projects.">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23c54e21'/%3E%3Ctext x='32' y='41' font-family='Helvetica,Arial,sans-serif' font-size='22' font-weight='700' fill='white' text-anchor='middle'%3EVSZ%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..900;1,9..144,400..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/style.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Person",
+  "@id": "https://victoriasz.com/#person",
   "name": "Victoria Scott Zhang",
+  "url": "https://victoriasz.com/",
   "jobTitle": "Cloud Product Manager",
   "description": "Cloud Product Manager at IBM writing about product strategy, cloud platform growth, and container/AI infrastructure.",
   "worksFor": {
@@ -25,23 +30,42 @@
   "email": "mailto:victoriascott2014@gmail.com",
   "sameAs": [
     "https://www.linkedin.com/in/vscottz/",
-    "https://medium.com/@vscottz"
+    "https://medium.com/@vscottz",
+    "https://hackernoon.com/u/vsz18"
   ],
   "knowsAbout": [
     "Cloud Computing",
     "Product Management",
+    "Generative Engine Optimization (GEO)",
+    "AI Search Discoverability",
+    "Containers",
     "Kubernetes",
-    "OpenShift",
+    "Red Hat OpenShift",
+    "IBM Cloud",
+    "Multi-Cloud Security",
     "Platform Growth",
     "AI Operations"
   ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "MetroDex",
+  "url": "https://metrodex.onrender.com/",
+  "description": "Turns your runs and walks into a collection of New York City's 472 subway stations. Import routes from Strava or GPX; every station within 75 meters of a route is collected.",
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "Web",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "author": { "@id": "https://victoriasz.com/#person" }
 }
 </script>
 </head>
 <body>
 
 <header class="site">
-  <div class="wrap">
+  <div class="wrap wide">
     <a class="site-name" href="/">Victoria Scott Zhang</a>
     <nav class="site-nav">
       <a href="/" class="active">Home</a>
@@ -51,42 +75,135 @@
   </div>
 </header>
 
-<main>
-  <div class="wrap">
-    <div class="hero">
-      <img class="avatar" src="/assets/images/headshot.jpg" alt="Victoria Scott Zhang">
-      <div class="hero-text">
-        <h1>Hi, I'm Victoria.</h1>
-        <p class="tagline">Product Manager.</p>
+<main class="home">
+  <div class="wrap wide">
+
+    <section class="masthead">
+      <div class="issue-line">
+        <span>Vol. 1</span>
+        <span id="issue-date">October 2026</span>
+        <span>New York, NY</span>
       </div>
-    </div>
+      <p class="nameplate">The <span>VSZ</span> Review</p>
+      <p class="masthead-sub">Product, AI &amp; the cloud, from someone who ships things and occasionally breaks them.</p>
+    </section>
 
-    <div class="currently">
-      <span>&#128214; <span class="label">Reading:</span> <em>The Seeker and the Sage</em></span>
-      <span>&#127939; <span class="label">Training for:</span> NYC Marathon</span>
+    <section class="cover">
+      <div class="cover-text">
+        <p class="kicker">Cover story</p>
+        <h1 class="cover-headline">Hi, I&rsquo;m Victoria. I build things, <mark>break them</mark>, and write about what I learned.</h1>
+        <p class="dek">
+          By day I&rsquo;m a cloud product manager at IBM, where my job is making sure AI gets the
+          answers about IBM Cloud right. Outside work I build side projects, train for the NYC
+          Marathon, and turn all of it into essays.
+        </p>
+        <p class="byline">Princeton CS &rsquo;18 &middot; NYU Stern MBA &rsquo;23 &middot; New York</p>
+        <div class="cover-ctas">
+          <a class="btn" href="/writing/">Read the writing &rarr;</a>
+          <a class="btn ghost" href="/resume/">See the resume</a>
+        </div>
+      </div>
+      <figure class="cover-photo">
+        <img src="/assets/images/headshot.jpg" alt="Victoria Scott Zhang" width="500" height="500">
+        <figcaption>On the cover: Victoria, PM at IBM Cloud</figcaption>
+      </figure>
+    </section>
+
+    <section class="numbers" aria-labelledby="numbers-head">
+      <h2 class="section-head" id="numbers-head">By the numbers</h2>
+      <div class="stats">
+        <div class="stat"><span class="stat-fig">40&rarr;90<small>%</small></span><span class="stat-label">AI search visibility for IBM Cloud strategic topics</span></div>
+        <div class="stat"><span class="stat-fig">444<small>%</small></span><span class="stat-label">account growth from an onboarding redesign</span></div>
+        <div class="stat"><span class="stat-fig">72</span><span class="stat-label">MBA students who crashed my app at once</span></div>
+        <div class="stat"><span class="stat-fig">26.2</span><span class="stat-label">miles I&rsquo;m training for</span></div>
+      </div>
+    </section>
+
+    <section class="feature" aria-labelledby="feature-head">
+      <div class="feature-text">
+        <p class="kicker">Special feature &middot; Side project</p>
+        <h2 class="feature-headline" id="feature-head">MetroDex: how many of NYC&rsquo;s 472 subway stations have you run past?</h2>
+        <p>
+          I built MetroDex to turn runs and walks into a collection of New York&rsquo;s subway
+          stations. Connect Strava or upload a GPX file, and every station within 75 meters of
+          your route is yours. You also get 40 badges, a map in subway line colors, and a
+          &ldquo;subway personality&rdquo; based on how you move through the city.
+        </p>
+        <div class="line-bullets" aria-hidden="true"><span style="background:#ee352e">1</span><span style="background:#00933c">4</span><span style="background:#b933ad">7</span><span style="background:#0039a6">A</span><span style="background:#ff6319">B</span><span style="background:#6cbe45">G</span><span style="background:#996633">J</span><span style="background:#a7a9ac">L</span><span style="background:#fccc0a;color:#1b1a17">N</span><span style="background:#808183">S</span></div>
+        <div class="cover-ctas">
+          <a class="btn" href="https://metrodex.onrender.com/" target="_blank" rel="noopener">Start collecting &rarr;</a>
+          <span class="feature-note">Free &middot; No account &middot; Routes stay on your device</span>
+        </div>
+      </div>
+      <a class="feature-shot" href="https://metrodex.onrender.com/" target="_blank" rel="noopener">
+        <img src="/assets/images/metrodex.jpg" alt="MetroDex homepage: 472 subway stations. How many have you run or walked past?" width="1600" height="1000" loading="lazy">
+      </a>
+    </section>
+
+    <section class="inside">
+      <div class="contents">
+        <h2 class="section-head">In this issue</h2>
+        <ol class="toc">
+          <li><a href="https://hackernoon.com/what-i-learned-about-websockets-scale-and-vibe-coding-after-my-app-broke-live" target="_blank" rel="noopener"><span class="toc-num">01</span><span class="toc-title">My app broke live in front of 72 students. Here&rsquo;s what I learned.</span><span class="toc-section">Lessons</span></a></li>
+          <li><a href="https://www.linkedin.com/pulse/from-ai-innovation-operations-why-containers-matter-era-scott-zhang-mexuc/" target="_blank" rel="noopener"><span class="toc-num">02</span><span class="toc-title">AI agents are easy to build and hard to run. Containers fix that.</span><span class="toc-section">AI</span></a></li>
+          <li><a href="https://medium.com/ibm-cloud/what-platform-teams-miss-when-choosing-a-cloud-for-openshift-76be1022b883" target="_blank" rel="noopener"><span class="toc-num">03</span><span class="toc-title">Who really owns your OpenShift upgrades?</span><span class="toc-section">Containers</span></a></li>
+          <li><a href="https://www.linkedin.com/pulse/how-do-you-secure-applications-deployed-across-clouds-scott-zhang-yccle/" target="_blank" rel="noopener"><span class="toc-num">04</span><span class="toc-title">Securing apps across many clouds, from day one</span><span class="toc-section">Security</span></a></li>
+          <li><a href="https://medium.com/@vscottz/why-developing-with-ibm-bob-and-deploying-to-code-engine-is-the-ultimate-power-couple-0b2eb0f0be0f" target="_blank" rel="noopener"><span class="toc-num">05</span><span class="toc-title">IBM Bob and Code Engine, told like a reality show</span><span class="toc-section">AI</span></a></li>
+        </ol>
+        <a class="more-link" href="/writing/">The full archive &rarr;</a>
+      </div>
+      <aside class="sidebar">
+        <h2 class="section-head">Off the clock</h2>
+        <div class="countdown" data-race="2026-11-01">
+          <p class="countdown-kicker">&#127939; NYC Marathon</p>
+          <p class="countdown-fig"><span class="countdown-days">Nov 1</span> <span class="countdown-unit"></span></p>
+          <p class="countdown-note">Sunday, November 1, 2026 &middot; 26.2 miles, five boroughs</p>
+        </div>
+        <div class="currently">
+      <!-- goodreads:start -->
+      <span>&#128214; <span class="label">Reading:</span> <a href="https://www.goodreads.com/book/show/40242274" target="_blank" rel="noopener" title="A Random Walk Down Wall Street by Burton G. Malkiel on Goodreads"><em>A Random Walk Down Wall Street</em></a></span>
+      <!-- goodreads:end -->
+      <span>&#128131; <span class="label">Sambista:</span> Inocentes de Belford Roxo, Carnaval 2026</span>
       <span>&#9997;&#65039; <span class="label">Writing about:</span> AI &amp; container infrastructure</span>
-    </div>
+        </div>
+      </aside>
+    </section>
 
-    <p class="lede">
-      Welcome to my website! I build cloud products at IBM and write around product strategy
-      and growth. This site collects my writing in one place and has my resume for those who
-      want to know more.
-    </p>
+    <section class="letter">
+      <p class="kicker">From the editor</p>
+      <p>
+        Thanks for picking up this issue. This site collects my writing on AI, containers, and
+        cloud security, plus my <a href="/resume/">resume</a> for anyone who wants the long
+        version. If something here sparks an idea, come say hi on
+        <a href="https://www.linkedin.com/in/vscottz/" target="_blank" rel="noopener">LinkedIn</a>.
+      </p>
+      <p class="signoff">&mdash; Victoria</p>
+    </section>
 
-    <p>
-      Have a look at my <a href="/writing/">writing</a>, or jump straight to my
-      <a href="/resume/">resume</a>. You can also find me on
-      <a href="https://www.linkedin.com/in/vscottz/" target="_blank" rel="noopener">LinkedIn</a>.
-    </p>
   </div>
 </main>
 
 <footer class="site">
-  <div class="wrap">
-    &copy; <span id="year"></span> Victoria Scott Zhang
+  <div class="wrap wide">
+    <span>&copy; <span id="year"></span> Victoria Scott Zhang</span>
+    <span class="colophon">Published from New York. Printed on 100% recycled pixels.</span>
   </div>
 </footer>
 
-<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+document.getElementById('issue-date').textContent = new Date().toLocaleString('en-US', { month: 'long', year: 'numeric' });
+(function () {
+  var box = document.querySelector('.countdown');
+  var r = box.dataset.race.split('-').map(Number);
+  var now = new Date();
+  // Whole calendar days between today (local) and race day.
+  var days = Math.round((Date.UTC(r[0], r[1] - 1, r[2]) - Date.UTC(now.getFullYear(), now.getMonth(), now.getDate())) / 864e5);
+  var fig = box.querySelector('.countdown-days'), unit = box.querySelector('.countdown-unit');
+  if (days > 0) { fig.textContent = days; unit.textContent = days === 1 ? 'day to go' : 'days to go'; }
+  else if (days === 0) { fig.textContent = 'Race day!'; unit.textContent = ''; }
+  else { fig.textContent = '\u{1F3C5}'; unit.textContent = 'Finished it!'; box.classList.add('done'); }
+})();
+</script>
 </body>
 </html>

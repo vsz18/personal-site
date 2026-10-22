@@ -21,3 +21,5 @@ Allow: /
 
 User-agent: CCBot
 Allow: /
+
+Sitemap: https://victoriasz.com/sitemap.xml
