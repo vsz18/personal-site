@@ -41,7 +41,7 @@ links = [
 ]
 if len(books) > MAX_BOOKS:
     links.append(f'<a href="{SHELF}" target="_blank" rel="noopener">+{len(books) - MAX_BOOKS} more</a>')
-item = f'<span>&#128214; <span class="label">Reading:</span> {" &amp; ".join(links)}</span>'
+item = f'<p class="life-value">{" &amp; ".join(links)}</p>'
 
 page = open(PAGE, encoding="utf-8").read()
 pattern = re.compile(r"(<!-- goodreads:start -->\n)(.*?)(\n\s*<!-- goodreads:end -->)", re.S)

@@ -15,7 +15,7 @@
 
 ## Pages
 
-- [Home](https://victoriasz.com/): Bio, key results, the MetroDex side project, a contents list of featured articles, and what Victoria is currently reading and training for.
+- [Home](https://victoriasz.com/): Bio, key results, experience and education, expertise, selected writing, the MetroDex side project, interests outside work, and contact links.
 - [Writing](https://victoriasz.com/writing/): List of published articles (LinkedIn, Medium,
   HackerNoon) with titles, publications, dates, and summaries.
 - [Resume](https://victoriasz.com/resume/): Full work history, education, skills, and a
