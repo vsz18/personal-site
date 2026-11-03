@@ -8,10 +8,11 @@
 
 ## Key facts
 
-- Role: Cloud Product Manager at IBM (2021 to present); previously Technical Sales Specialist at IBM (2018 to 2021).
-- Grew AI search visibility for IBM Cloud strategic topics from 40% to 90% through content strategy.
+- Role: Cloud Product Manager at IBM (2021 to present), managing the product roadmap for four IBM Cloud Platform pillars: Registration, Console, Search & Tagging, and Catalog. Previously Technical Sales Specialist at IBM (2018 to 2021).
+- Pioneered Generative Engine Optimization (GEO) at IBM Cloud: grew it from an early hypothesis into an organization-wide program optimizing IBM Cloud's visibility in AI-driven search (ChatGPT, Perplexity, Google AI Overviews), raising AI search visibility for strategic topics from 40% to 90% through content and architectural experiments.
 - Redesigned IBM Cloud onboarding, driving a 444% increase in account growth.
-- Areas of expertise: generative engine optimization (GEO), AI search discoverability, product management, containers, Kubernetes, Red Hat OpenShift, IBM Cloud, multi-cloud security, AI operations.
+- Skills: strategic product leadership, generative engine optimization (GEO) and SEO, roadmapping, data-driven product decisions (Amplitude), cross-functional alignment, go-to-market strategy.
+- Topics written about: AI operations, containers, Kubernetes, Red Hat OpenShift, IBM Cloud, multi-cloud security.
 
 ## Pages
 

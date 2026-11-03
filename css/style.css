@@ -30,6 +30,8 @@ body {
   font-size: 17px;
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 ::selection { background: var(--highlight); }
@@ -603,18 +605,112 @@ ul.bullets li::marker { color: var(--accent); }
 
 @media (max-width: 560px) {
   body { font-size: 16px; }
-  h1 { font-size: 36px; }
-  .hero-lede { font-size: 18px; }
-  .section { margin-top: 64px; }
-  .section-title { font-size: 26px; }
-  .stats { gap: 10px; }
-  .stat { padding: 18px 16px; }
-  .stat-fig { font-size: 32px; }
-  .life { grid-template-columns: 1fr; }
-  .project, .contact, .career > .card { padding: 24px 20px; }
-  .piece, .piece.featured { padding: 22px 20px; }
-  nav.site-nav a { padding: 6px 9px; }
-  header.site .wrap { padding-top: 10px; padding-bottom: 10px; }
+  .wrap { padding: 0 20px; }
+  main { padding: 28px 0 64px; }
+
+  /* compact header: name and nav share one row, and it scrolls away */
+  header.site { position: static; }
+  header.site .wrap { min-height: 56px; flex-wrap: nowrap; gap: 8px; }
+  .site-name { font-size: 16px; gap: 7px; white-space: nowrap; }
+  .site-name::before { width: 7px; height: 7px; }
+  nav.site-nav { gap: 0; font-size: 14px; margin-right: -7px; }
+  nav.site-nav a { padding: 10px 7px; }
+  nav.site-nav a[href="/"] { display: none; } /* the name already links home */
+  nav.site-nav a.active { background: none; color: var(--accent); }
+
+  h1 { font-size: 34px; }
+
+  /* hero: small photo beside the eyebrow so name, pitch and CTAs fit on the first screen */
+  .hero { gap: 0; }
+  .hero-photo { max-width: 88px; margin-bottom: 18px; }
+  .hero-photo::before { display: none; }
+  .hero-photo img { border-radius: 50%; box-shadow: 0 0 0 3px var(--surface), 0 0 0 4px var(--line); }
+  .hero h1 { font-size: 38px; margin-bottom: 14px; }
+  .hero-lede { font-size: 17px; margin-bottom: 22px; }
+  .hero-ctas, .contact-links {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .hero-ctas .btn:first-child, .contact-links .btn:first-child { grid-column: 1 / -1; }
+  .hero-ctas .btn, .contact-links .btn { justify-content: center; padding: 14px 16px; }
+  .hero-creds { flex-direction: column; gap: 4px; }
+
+  .section { margin-top: 56px; }
+  .section-head { margin-bottom: 18px; }
+  .section-title { font-size: 25px; }
+
+  /* impact: one compact row per stat */
+  .stats { grid-template-columns: 1fr; gap: 10px; }
+  .stat {
+    display: grid;
+    grid-template-columns: 112px 1fr;
+    align-items: center;
+    gap: 14px;
+    padding: 16px 18px;
+  }
+  .stat-fig { font-size: 30px; margin: 0; }
+
+  .career > .card { padding: 22px 20px; }
+  .role ul { font-size: 15px; }
+
+  /* selected writing: swipeable row instead of a long stack */
+  .articles {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    margin: 0 -20px;
+    padding: 4px 20px 14px;
+    scroll-padding: 0 20px;
+    scrollbar-width: none;
+  }
+  .articles::-webkit-scrollbar { display: none; }
+  .article { flex: 0 0 84%; scroll-snap-align: start; padding: 20px; }
+  .article:hover { transform: none; }
+  .article h3 { font-size: 19px; }
+
+  .project { padding: 22px 20px; gap: 24px; }
+  .project h3 { font-size: 26px; }
+  .project-ctas .btn { width: 100%; justify-content: center; }
+
+  /* beyond work: two-up grid, countdown spans the row */
+  .life { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .life-card { padding: 16px; }
+  .life-card.countdown { grid-column: 1 / -1; }
+  .life-icon { font-size: 20px; margin-bottom: 10px; }
+  .life-label { font-size: 11px; }
+  .life-value { font-size: 15px; }
+
+  .contact { padding: 26px 20px; gap: 20px; }
+  .contact h2 { font-size: 27px; }
+
+  /* writing page */
+  .tagline { font-size: 17px; margin-bottom: 24px; }
+  .piece, .piece.featured { padding: 20px 18px; }
+  .piece:hover { transform: none; }
+  .piece-title, .piece.featured .piece-title { font-size: 22px; }
+  .piece-excerpt { font-size: 15.5px; }
+  .tag { padding: 6px 12px; font-size: 13px; }
+  .chip { padding: 9px 14px; }
+
+  /* resume page */
+  .resume-header { margin-bottom: 24px; }
+  .download-btn { width: 100%; text-align: center; padding: 14px 20px; }
+
+  footer.site .wrap { flex-direction: column; }
+
+  .contact-row { flex-direction: column; gap: 2px; }
+  .contact-row span:nth-of-type(2) { display: none; } /* the "·" separator */
+}
+
+@media (max-width: 380px) {
+  .site-name { font-size: 15px; }
+  nav.site-nav { font-size: 13.5px; }
+  nav.site-nav a { padding: 10px 5px; }
+  .hero h1 { font-size: 34px; }
+  .stat { grid-template-columns: 96px 1fr; }
+  .stat-fig { font-size: 26px; }
 }
 
 @media print {
